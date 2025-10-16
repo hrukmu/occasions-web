@@ -1,0 +1,53 @@
+{
+  "name": "nova-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@hookform/resolvers": "^5.1.1",
+    "@monaco-editor/react": "^4.7.0",
+    "@mui/icons-material": "^7.1.1",
+    "@mui/material": "^7.1.1",
+    "@mui/material-nextjs": "^7.1.1",
+    "@mui/x-data-grid": "^8.5.1",
+    "@mui/x-data-grid-generator": "^8.5.2",
+    "@mui/x-date-pickers": "^8.5.1",
+    "@mui/x-tree-view": "^8.5.1",
+    "@react-hook/window-size": "^3.1.1",
+    "@tanstack/react-query": "^5.80.6",
+    "@types/luxon": "^3.6.2",
+    "axios": "^1.9.0",
+    "date-fns": "^4.1.0",
+    "deep-equal": "^2.2.3",
+    "jotai": "^2.12.5",
+    "luxon": "^3.6.1",
+    "next": "15.3.3",
+    "prepend-http": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.57.0",
+    "react-hot-toast": "^2.5.2",
+    "react-phone-number-input": "^3.4.12",
+    "recharts": "^2.15.3",
+    "zod": "^3.25.62"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/deep-equal": "^1.0.4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.3",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "eslint-plugin-security": "^3.0.1",
+    "typescript": "5.9.2"
+  }
+}

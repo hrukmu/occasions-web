@@ -1,0 +1,9 @@
+{
+  "jsxSingleQuote": true,
+  "printWidth": 130,
+  "semi": false,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "endOfLine": "auto",
+  "trailingComma": "es5"
+}
